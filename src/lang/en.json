@@ -1,0 +1,240 @@
+{
+    "Me": {
+        "name": "Felicia",
+        "degree": "Front-End Engineer",
+        "position": "Taipei, Taiwan",
+        "text": "Front-end engineer with a background in graphic and web design. I enjoy observing people, trying new things, and drawing the occasional illustration."
+    },
+    "lang": {
+        "en": "English",
+        "tw": "Chinese"
+    },
+    "PicAlt": "Picture",
+    "BrowserTip": "Best viewed in Chrome at a resolution of 1450 x 720 or higher",
+    "About": {
+        "Skill": {
+            "name": "Skills",
+            "ui": {
+                "name": "Photoshop / Illustrator / Figma",
+                "text": "Trained in design and able to choose the right tool for each task: Figma for user interfaces, Illustrator for vector graphics, and Photoshop for photo retouching and print advertising.",
+                "meta": "5+ years of work experience"
+            },
+            "html": {
+                "name": "HTML5 / CSS3 / JavaScript",
+                "text": "Build responsive web pages with HTML, CSS, and JavaScript, and regularly use browser developer tools to study how well-made sites work.",
+                "meta": "7+ years of work experience"
+            },
+            "dev": {
+                "name": "React / Redux / Vue / Vuex / Vite / TypeScript",
+                "text": "Familiar with single-page applications and API integration, with a focus on concise, maintainable code.",
+                "meta": "7+ years of work experience"
+            },
+            "other": {
+                "name": "Node.js / Socket.IO",
+                "text": "Used to build a real-time chat room; basic understanding of back-end concepts.",
+                "meta": "Personal practice projects"
+            },
+            "level": {
+                "l1": {
+                    "name": "Beginner",
+                    "desc": "Understand the basic concepts"
+                },
+                "l2": {
+                    "name": "Basic",
+                    "desc": "Used in practice projects"
+                },
+                "l3": {
+                    "name": "Competent",
+                    "desc": "Can handle typical work tasks"
+                },
+                "l4": {
+                    "name": "Proficient",
+                    "desc": "Can complete work projects independently"
+                },
+                "l5": {
+                    "name": "Expert",
+                    "desc": "Can solve complex problems independently"
+                }
+            }
+        },
+        "LanguageAbility": {
+            "name": "Languages",
+            "ch": "Chinese",
+            "en": "English",
+            "chLevel": "Native",
+            "enLevel": "Intermediate"
+        },
+        "Education": {
+            "name": "Education",
+            "school": "National Dong Hwa University",
+            "major": "Department of Arts and Design",
+            "degree": "Bachelor's degree",
+            "viceMajor": "Minor in Elementary Education",
+            "training": "Institute for Information Industry",
+            "trainingCourse": "Front-End Engineer Training Program"
+        },
+        "Introduce": {
+            "name": "About Me",
+            "text": {
+                "fir": "I am a front-end engineer with a design background. While working as a graphic designer, I was introduced to programming and became interested in it, so in 2018 I completed full front-end training at the Institute for Information Industry. I then joined Cloudnifier as its first and only front-end engineer, handling UI design, UX flows, page implementation, and API integration.",
+                "sec": "Since June 2023, I have worked with two other front-end engineers and three back-end engineers to develop and maintain an A-to-B-to-C product for influencer sponsorships and influencer management. It currently consists of three websites: a public site for influencers, an internal site where the company manages influencers, and an external site where influencers track the performance of their own sponsored work.",
+                "thir": "I now use Claude as my main development tool and do code reviews to keep quality high. I believe AI changes how we write code, not our responsibility for the result. Tools can take on repetitive implementation, while engineers should focus on clarifying requirements, planning architecture, weighing trade-offs, and making sure every piece of code is correct, secure, and maintainable.",
+                "four": "I set a learning plan every year to keep up with front-end technology, and I have recently been studying Nuxt 3. I believe a solid foundation in JavaScript is the key both to picking up new frameworks quickly and to judging the quality of AI-generated code."
+            }
+        },
+        "License": {
+            "name": "Certifications"
+        },
+        "Experience": {
+            "name": "Work Experience",
+            "fir": {
+                "name": "Chieng Kang Enterprise",
+                "title": "Graphic Design Intern",
+                "text": "Assisted with graphic design work"
+            },
+            "sec": {
+                "name": "SinPu Elementary School",
+                "title": "Substitute and After-School Teacher",
+                "text": "Taught various subjects as a substitute teacher\nTaught and looked after students in the after-school program"
+            },
+            "thir": {
+                "name": "Happy Shopping Co.",
+                "title": "Graphic Designer",
+                "text": "Retouched large volumes of product photos and designed banners for an e-commerce platform\nListed products through the site's admin system, which led me to start teaching myself programming"
+            },
+            "four": {
+                "name": "Cloudnifier",
+                "title": "Front-End Engineer",
+                "text": "Developed web applications with separate front ends and back ends at a Microsoft partner company, mainly using Vue.js, with React on some projects\nIntegrated APIs and worked with back-end engineers to deliver features\nDesigned web and app user interfaces in Figma"
+            },
+            "present": "Present",
+            "five": {
+                "name": "Influencer Marketing Platform Company",
+                "title": "Front-End Engineer",
+                "text": "Develop and maintain an A-to-B-to-C product for influencer sponsorships and management with two other front-end and three back-end engineers\nWork across the public influencer site, the internal influencer management site, and the sponsorship data site for influencers\nUse Claude in daily development and take part in code reviews"
+            }
+        },
+        "Contact": {
+            "name": "Contact"
+        }
+    },
+    "Profile": {
+        "Catorge": {
+            "All": "All",
+            "Web": "Web Design",
+            "Imitate": "Website Replicas",
+            "Testing": "Practice Projects",
+            "Design": "Graphic Design"
+        },
+        "Datail": {
+            "Online": "Live site",
+            "Imitate": "Original site",
+            "UI": "UI design",
+            "FrontEnd": "Front end",
+            "BackEnd": "Back end",
+            "Plugin": "Libraries",
+            "Color": "Color Scheme",
+            "Team": "Team Responsibilities",
+            "Technology": "Technologies",
+            "Click": "View",
+            "Previous": "Back",
+            "Photography": "Photography"
+        },
+        "All": {
+            "Resume": {
+                "name": "Portfolio",
+                "sum": "A collection of my work since I entered the field, now in its third version",
+                "int": "I built the first version without a framework when I had just changed careers, then rewrote it in Vue 2. The current version uses TypeScript, Vue 3, and Vite.",
+                "color": "Inspired by coral, a popular color in 2018, the year I changed careers. Dark gray and navy strengthen the overall visual impression."
+            },
+            "Ccg": {
+                "name": "Chinachem",
+                "sum": "An admin system for customer service staff, integrated with Dynamics 365 data (simplified demo)",
+                "int": "The production project uses OAuth 2.0 for login. This demo shows only some of the front-end features.",
+                "color": "Based on Chinachem's main brand colors, with a clean, simple design suited to an admin system."
+            },
+            "Yata": {
+                "name": "Yata",
+                "sum": "A live e-commerce project that I helped maintain for a short time; this is a simplified demo rebuilt with different tools",
+                "int": "The original project used React, TypeScript, Redux, Next.js, and Tailwind. I rebuilt this version as a server-side rendered site using Vite, React, TypeScript, Redux, and Tailwind, leaving out login, shopping, and favorites."
+            },
+            "Automated": {
+                "name": "FlowChart",
+                "sum": "A workflow automation system that lets users schedule tasks and set the order in which they run",
+                "int": "I handled the visual design, user experience, and front-end development on my own. Because this is a B2B project, the demo shows only the front end and uses mock data.",
+                "color": "Navy blue creates a calm, professional workspace, paired with pure white. Components use bright, saturated, contrasting colors so users can recognize and operate them intuitively."
+            },
+            "Form": {
+                "name": "Form",
+                "sum": "Loading Vue 3 from a CDN to explore how it differs from Vue 2",
+                "int": "A company project, shown here before API integration. Vue 2's DOM rendering could not handle the large amount of data expected, so I switched to Vue 3, which improved performance significantly."
+            },
+            "Cloudnifier": {
+                "name": "Cloudnifier",
+                "sum": "Originally built as the company website, later used to experiment with front-end features",
+                "int": "I completed everything from UI design to front-end implementation for this planned company website. A team in Hong Kong later took over the official site, so this version was never launched.",
+                "color": "The main color is the blue of the company logo, accented with related colors of similar saturation and brightness to add visual interest."
+            },
+            "Chatroom": {
+                "name": "Simple Chat Room",
+                "sum": "A real-time chat room built to practice Node.js and Socket.IO",
+                "int": "It was originally hosted on Heroku. Since Heroku ended its free plan, no online demo is currently available."
+            },
+            "liteOn": {
+                "name": "LITE-ON",
+                "sum": "A project information site built with React",
+                "int": "A company project that makes it easy for users to review the progress of each item. The API has been removed from this demo, so all content is static."
+            },
+            "AnimalSINGLE50": {
+                "name": "Animal SINGLE50",
+                "sum": "A playful dating site for pets left home alone",
+                "int": "A front-end practice project based on the idea that pets who cannot go out should still be able to make new friends from home.",
+                "color": "Blue represents stability and calm, while purple carries a little of red's passion. The two are close on the color wheel yet slightly contrasting, creating a balanced, harmonious look."
+            },
+            "WooderfulLife": {
+                "name": "Wooderful Life",
+                "sum": "A team graduation project that redesigned the website of a well-known creative brand",
+                "int": "This was our final team project at the Institute for Information Industry. Starting from the brand's existing website, we reworked the color scheme and most of the site structure, and added membership and shopping features. To make the site more interactive and memorable, we also created a desktop decoration feature and a custom music box builder.",
+                "color": "The palette consists of white, matcha green, gray, and clownfish orange. The main color, clownfish orange, comes from the brand's signature wooden products and feels both natural and playful. Matcha green balances its warmth, keeping the site lively without being overwhelming.",
+                "teamUi": "Home, About, News, Play, and member login and registration pages",
+                "teamFrontEnd": "Home, About, Play (custom music box page and features), Store Locations, and Contact pages",
+                "teamBackEnd": "Database and API development"
+            },
+            "Manager": {
+                "name": "Manager Today",
+                "sum": "A website replica for layout practice",
+                "int": "I recreated an existing website to practice HTML5 and CSS3 layouts."
+            },
+            "GravityDaze": {
+                "name": "GravityDaze",
+                "sum": "A website replica for layout practice",
+                "int": "I recreated the game's official website to practice HTML5 and CSS3 layouts."
+            },
+            "Livetools": {
+                "name": "Livetools",
+                "sum": "A website replica for layout practice",
+                "int": "I recreated an online UI tool site to practice HTML5 and CSS3 layouts."
+            },
+            "WheatherBox": {
+                "name": "Weather Box",
+                "sum": "A small page built on CodePen",
+                "int": "A CSS practice project."
+            },
+            "Phone": {
+                "name": "Phone Simulator",
+                "sum": "A small page built on CodePen",
+                "int": "A JavaScript practice project."
+            },
+            "AppDesign": {
+                "name": "Music App UI Design",
+                "sum": "Interface designs for a music streaming app",
+                "int": "A music app interface designed around a pink color scheme."
+            },
+            "Graphic": {
+                "name": "Graphic Design Work",
+                "sum": "Graphic design work from before I became a front-end engineer",
+                "int": "A selection of my graphic design work."
+            }
+        }
+    }
+}
